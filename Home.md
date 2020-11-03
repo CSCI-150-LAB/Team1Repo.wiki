@@ -38,13 +38,13 @@ be aesthetically pleasing in order to inhance the experience.
 
 The user will need to have access to an account in order to buy and sell. Requirements will
 include the First Name, Last Name, personal or professional email.
-Buyers will be given a prompt to enter payment information using paypal and sellers will 
+Buyers will be given a prompt to enter payment information using Paypal and sellers will 
 be able to give a price on the product and describe it.  Listing will be available to users
 with no profile but will not be able to purchase anything without an account. 
 
 **1.3 Overview**
 
-threadRepo will be comprised of technolgies featured in the MERN Stack. 
+threadRepo will be comprised of technologies featured in the MERN Stack. 
 Those technologies being MongoDB, Express.js, React, and Node.js. 
 Using these Four technologies we will fully create our website, with all features listed in Scope.
 We go into further details in section 2. Description. 
