@@ -1,27 +1,36 @@
 # Wiki Tab
-threadRepo - CSCI 150 Fall 2020 Project
+**threadRepo - CSCI 150 Fall 2020 Project**
 
-1. Introduction
-2. Description
-3. Requirements
-  3.1 UI Requirements
-  3.2 Functional Requirements
-  3.3 Non-Functional Requirements
-4. Prioritization
-5. Diagrams
+**1. Introduction**
+
+**2. Description**
+
+**3. Requirements**
+
+       3.1 UI Requirements
+
+       3.2 Functional Requirements
+
+       3.3 Non-Functional Requirements
+
+**4. Prioritization**
+
+**5. Diagrams**
 
 -----------------------------------------------------------------------
 
-1. INTRODUCTION
+**1. INTRODUCTION**
 -------------------
 
-1.1 Purpose
+**1.1 Purpose**
+
 threadRepo is a website application that allows users to to purchase and sell clothes online. 
 This wiki is a complete collection of requirements for the development of threadRepo. 
 These requirements help in the development of the application by giving an outline of the 
 priorities to be taken during different stages of development.
 
-1.2 Scope
+**1.2 Scope**
+
 ThreadRepo Will be an e-commerse web application that is a place for users to buy and sell
 apparel and shoes.  Communication between users will be allowed for inquries, and we want 
 to give a user friendly approach to enable fast transactions. We want our web application to 
@@ -33,35 +42,27 @@ Buyers will be given a prompt to enter payment information using paypal and sell
 be able to give a price on the product and describe it.  Listing will be available to users
 with no profile but will not be able to purchase anything without an account. 
 
-1.3 Overview
+**1.3 Overview**
+
 threadRepo will be comprised of technolgies featured in the MERN Stack. 
 Those technologies being MongoDB, Express.js, React, and Node.js. 
 Using these Four technolgies we will full create our website, with all features listed in Scope.
 We go into further details in section 2. Description. 
 
 
-2. DESCRIPTION
------------------
+ ## **2. DESCRIPTION**
 
-2.1 Product Components
+***
+
+
+
+**2.1 Product Components**
 
 This is the basic layout of how our clients will access the database.
---------------------                     --------------------                    
--                  -                     -                  -
--                  -                     -                  -
--     CLIENT       -     <------>        -                  -
--                  -                     -                  -                       ----------------
--                  -                     -                  -                     -                  -    
---------------------                     -     SERVER       -   <-------->        -     DATABASE     -
--                  -                     -                  -                     -                  -
--                  -                     -                  -                     -                  -  
--     CLIENT       -     <------>        -                  -                       ----------------  
--                  -                     -                  -
--                  -                     -                  -
---------------------                     --------------------
+![](https://cdn.discordapp.com/attachments/746152925704749236/773258526272651284/unknown.png)
 
+**2.1.1 The Client**
 
-2.1.1 The Client
 The client is our website we created.  This will be responsible for allowing users to
 access features on the website which will only be available after they have logged in.
 The ability to access these features is done by a user interface which is implemented using
@@ -69,7 +70,8 @@ React (Javascript library) and Material-Ui (A React UI Framework).  These will h
 development process become faster and easier, while creating an aesthetically pleasing web site for 
 our users.
 
-2.1.2 The Server
+**2.1.2 The Server**
+
 The server is placed between the client and the database.  Here is where we handle user requests.
 This is done by using routes that send and recieve information from the client to the webserver where 
 our data is then saved in the database.  When a user decides to login or register , this is sent to the 
@@ -77,7 +79,8 @@ server side which is connected to the database.The server will also handle any e
 present and are redirected to the client if it is relevant.  Node js and Express js are the server 
 side programming languages we are using. 
 
-2.1.3 The Database
+**2.1.3 The Database**
+
 MongoDB will be the database that holds our user's information as well as the listings they create.
 The user needs to authenticate themselves to access the stored user data in the database, and this is done
 by signing in where we will compare the hashed password in the database with the password they input in the front
@@ -85,55 +88,27 @@ end(sign in page of website).  As the creators of the website we are able to alt
 base if needed. This includes altering the specific properties of a listing to deleting an account.
 
 
-Example Storage of user account & listing in mongoDB :
+**Example Storage of user account & listing in mongoDB :**
 
-id: {abclesajip1k3il3234k}
-"username": "Iloveclothes",
-"firstname": "Bob",
-"lastname": "Billy",
-"email": "ilclothes@gmail.com",
-"password": " *hashed* "
+![](https://cdn.discordapp.com/attachments/746152925704749236/773261290457530429/unknown.png)
 
 
-id: {1oslxeiaosphjs2123o}
-"username": "Iloveclothes",
-"name" : "Bob Billy",
-"description": "Pants with tears",
-"size": "S",
-"color": "light blue",
-"condition": "new",
-"price": "$15"
+![](https://cdn.discordapp.com/attachments/746152925704749236/773261866797236254/unknown.png)
 
 
 
-Example User login:
+**Example User login:**
 
-emai:
-----------------------------
--   ilclothes@gmail.com    -   
-----------------------------
-
-password:
-----------------------------
--    •••••••••••           -
-----------------------------
+![](https://cdn.discordapp.com/attachments/746152925704749236/773259299115892746/unknown.png)
 
 
 
-Example listing:
+**Example listing:**
 
-------------------------------
--           :)               -
--      -  - _ _  -  -        -
--    -  -I      I -  -      -
--   -  - I      I   - -       -
--        I      I            -
--        I------I            -
--                            -
--   BUY                      -
-------------------------------
+![](https://cdn.discordapp.com/attachments/746152925704749236/773263436007473162/unknown.png)
 
-2.2 Users
+**2.2 Users**
+
 This website will have a user and an admin.  The user will need functionality 
 that is provided from the client.  Some examples include creating an account,
 logging in, creating a list, changing profile page.  The users will also need
@@ -141,7 +116,7 @@ functionality for communicating with sellers, which the server will need to do
 in order transfer the messsage between users.
 
 
-3. Requirements
+## **3. Requirements**
 -------------------
 3.1 UI Requirements
 Home page, login page, listing page, checkout page, user profile page, etc.
