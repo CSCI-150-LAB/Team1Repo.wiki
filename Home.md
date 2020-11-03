@@ -37,7 +37,7 @@ to give a user friendly approach to enable fast transactions. We want our web ap
 be aesthetically pleasing in order to inhance the experience. 
 
 The user will need to have access to an account in order to buy and sell. Requirements will
-include the First Name, Last Name, personal or professional email, What they buy and sell.
+include the First Name, Last Name, personal or professional email.
 Buyers will be given a prompt to enter payment information using paypal and sellers will 
 be able to give a price on the product and describe it.  Listing will be available to users
 with no profile but will not be able to purchase anything without an account. 
