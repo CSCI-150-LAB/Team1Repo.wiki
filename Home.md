@@ -258,7 +258,7 @@ Access website
 
 
 
-4. Prioritization
+# 4. Prioritization
 -------------------
 The order of priority for threadRepo starts with establishing a functional main webpage, this 
 means having a properly layed out design for the site.  There will be some examples of listings
