@@ -46,7 +46,7 @@ with no profile but will not be able to purchase anything without an account.
 
 threadRepo will be comprised of technolgies featured in the MERN Stack. 
 Those technologies being MongoDB, Express.js, React, and Node.js. 
-Using these Four technolgies we will full create our website, with all features listed in Scope.
+Using these Four technologies we will fully create our website, with all features listed in Scope.
 We go into further details in section 2. Description. 
 
 
