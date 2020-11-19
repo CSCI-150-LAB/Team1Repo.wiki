@@ -296,25 +296,25 @@ Access website
         * Rationale: For the user to see their order history. 
         * Dependency: FR9
 
-        ID: FR13
+        ID: FR14
         User settings/update profile
         * Description: The user can update their first and last name, email address, and password on this page.
         * Rationale: For the user to update their information.
         * Dependency: FR9
 
-        ID: FR14
+        ID: FR15
         User messages
         * Description: They can view a page of messages they have sent and received.
         * Rationale: For the user to be able to view their messages.
         * Dependency: FR9
 
-        ID: FR15
+        ID: FR16
         User sold listings
         * Description: They can view a page of all the listings they have sold.
         * Rationale: For the user to be able to view the listings they have sold.
         * Dependency: FR9
 
-        ID: FR16
+        ID: FR17
         Edit listing 
         * Description: If the user is on their profile page (which contains their available listings) or the user live listings page - the user can edit the picture, name, garment type, size, color, condition, price, and description of their available listing.
         * Rationale: For the user to able to edit their available listing.
