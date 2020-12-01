@@ -90,10 +90,10 @@ base if needed. This includes altering the specific properties of a listing to d
 
 **Example Storage of user account & listing in mongoDB :**
 
-![](https://cdn.discordapp.com/attachments/746152925704749236/773261290457530429/unknown.png)
+![](https://cdn.discordapp.com/attachments/746152925704749236/783169327384887296/unknown.png)
 
 
-![](https://cdn.discordapp.com/attachments/746152925704749236/773261866797236254/unknown.png)
+![](https://cdn.discordapp.com/attachments/746152925704749236/783168634633584710/unknown.png)
 
 
 
