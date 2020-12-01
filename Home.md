@@ -373,3 +373,7 @@ ability to customize their own profile pages.
 
 The final feature for threadRepo will be UI/UX polishing and minor tweaks to some of the functionality
 of the site.
+
+# 5. Diagrams
+-------------------
+![](https://cdn.discordapp.com/attachments/746039996972269692/783157104894148698/Use_case_diagram.png)
