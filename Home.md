@@ -99,13 +99,13 @@ base if needed. This includes altering the specific properties of a listing to d
 
 **Example User login:**
 
-![](https://cdn.discordapp.com/attachments/746152925704749236/773259299115892746/unknown.png)
+![](https://cdn.discordapp.com/attachments/746152925704749236/783171442073665616/unknown.png)
 
 
 
 **Example listing:**
 
-![](https://cdn.discordapp.com/attachments/746152925704749236/773263436007473162/unknown.png)
+![](https://cdn.discordapp.com/attachments/746152925704749236/783173161477996575/unknown.png)
 
 **2.2 Users**
 
