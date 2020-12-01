@@ -376,4 +376,4 @@ of the site.
 
 # 5. Diagrams
 -------------------
-![](https://cdn.discordapp.com/attachments/746039996972269692/783157104894148698/Use_case_diagram.png)
+![](https://discordapp.com/channels/746039996972269689/746039996972269692/783163047677001808)
