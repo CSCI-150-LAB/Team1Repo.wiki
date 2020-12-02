@@ -353,6 +353,11 @@ Access website
 * Description: All functions and interactions involving the database should take no lonegr than 5 seconds more or less.
 * Rationale: For the database to not be unresponsive and prevent flooding or slowing down of the database via infinite/slow requests. 
 
+3.3.3 Account security
+* Description: Passwords for user accounts are to be hashed
+* Rationale: For account security, accounts should not be breached with this since they are in the database.
+
+
 
 
 
