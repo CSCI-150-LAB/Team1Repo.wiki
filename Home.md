@@ -205,6 +205,12 @@ Home/splash page (All available listings)
     * Rationale: For the user to able to edit their available listing.
     * Dependency: UIR8
 
+    ID: UIR17
+    Private message page
+    * Description: If the user is on their profile page, they can view page where there messages are. It contains a button for a new conversation which then pops up a new dialogue box to choose the contact to have a new conversation wtih. There are columns for conversations and contacts. There is a section displaying the messages and a send button to send messages.
+    * Rationale: For the user to be able to contact other users especially in the case of purchasing their listing.
+    * Dependency: UIR8
+
   ID: UIR11
   Wishlist page
   * Description: Given the user is on the website, a user can view their wishlist which contains all the listings they have wishlisted. If the user has not wishlisted any listings, a message will be displayed stating the user has no items in their wishlist. If the user is not logged in, a login prompt will appear instead.
@@ -318,6 +324,12 @@ Access website
         Edit listing 
         * Description: If the user is on their profile page (which contains their available listings) or the user live listings page - the user can edit the picture, name, garment type, size, color, condition, price, and description of their available listing.
         * Rationale: For the user to able to edit their available listing.
+        * Dependency: FR9
+
+        ID: FR18
+        Private message
+        * Description: If the user is on their profile page, they can go to a page where there messages are. It contains conversations (messages) with other users and the ability to add them as contacts and start new conversations with other users.
+        * Rationale: For the user to be able to contact other users especially in the case of purchasing their listing.
         * Dependency: FR9
 
       ID: FR12
