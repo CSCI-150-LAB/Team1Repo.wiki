@@ -398,3 +398,9 @@ of the site.
 
 ### Class Diagram
 ![](https://cdn.discordapp.com/attachments/746039996972269692/783860169846423583/threadRepo_Class_Diagram.png)
+
+### Sequence Diagram: Create Listing
+![](https://cdn.discordapp.com/attachments/746039996972269692/783925601433944074/threadRepo_Create_Listing_SEQ_Diagram.png)
+
+### Sequence Diagram: Checkout Listing
+![](https://cdn.discordapp.com/attachments/746039996972269692/783926451359055892/Sequence_Diagram_threadRepo_.png)
