@@ -13,7 +13,7 @@
 
        2.1 Product Components
        
-       2.1.1 The Client
+       ### 2.1.1 The Client
        
        2.1.2 The Server
        
