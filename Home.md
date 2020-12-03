@@ -393,7 +393,7 @@ of the site.
 
 # 5. Diagrams
 -------------------
-### ## Use Case Diagram
+### Use Case Diagram
 ![](https://cdn.discordapp.com/attachments/746039996972269692/783163047367147561/Use_case_diagram_1.png)
 
 ### Class Diagram
