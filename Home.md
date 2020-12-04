@@ -302,7 +302,7 @@ Access website
 
       ID: FR8
       Checkout listing
-      * Description: Given a user is logged in and is on an available specific listing page, they are able to checkout via PayPal API.
+      * Description: Given a user is logged in and is on an available specific listing page, they are able to checkout via PayPal API. After a successful transaction, the seller of the listing is notified via e-mail from the email threadRepo@gmail.com containing who bought it and their address.
       * Rationale: For the user to purchase created listings from other users.
       * Dependency: FR4, FR6
 
